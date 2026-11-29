@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "model_key": "dsflash",
+  "provider": "deepseek",
+  "model_requested": "deepseek-flash",
+  "temperature": 1.0,
+  "max_tokens": 32000,
+  "top_p": null,
+  "effort": "high",
+  "truncated": false,
+  "attempts": 1,
+  "timestamp": "2026-10-02T21:20:12+00:00",
+  "harness_version": "1.0.0",
+  "output_bytes": 7838,
+  "model_reported": "deepseek-flash",
+  "response_id": "192d1366-845f-4ac9-b514-30fdad7fb849",
+  "usage": {
+    "prompt_tokens": 13095,
+    "completion_tokens": 15810,
+    "total_tokens": 28905,
+    "prompt_tokens_details": {
+      "cached_tokens": 12928
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 13801
+    },
+    "prompt_cache_hit_tokens": 12928,
+    "prompt_cache_miss_tokens": 167
+  },
+  "latency_s": 58.54,
+  "stop_reason": "stop"
+}
