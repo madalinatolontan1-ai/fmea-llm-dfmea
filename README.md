@@ -14,9 +14,9 @@ lab/score.py                 runs the analyzer on a table; verifiable rate
 lab/rescore.py               Boundary and NC-D checks
 pipeline/                    the analyzer (parsing, AP, rationale matching, datasheet grounding)
 fixtures/                    seven fixed outputs and expected results (regression test)
-runs/v3_datasheet/<model>/   API runs: fable, opus, gpt, grok, gemini31 (8 each)
-runs/v6_api/dsflash/         API runs: DeepSeek V4.1-Flash (8)
-runs/v6_chat/<model>/        web-interface runs used for validation: opus, gemini31, dsflash (8 each)
+v3_datasheet/<model>/        API runs: fable, opus, gpt, grok, gemini31 (8 each)
+v6_api/dsflash/              API runs: DeepSeek V4.1-Flash (8)
+v6_chat/<model>/             web-interface runs used for validation: opus, gemini31, dsflash (8 each)
 analysis/                    scripts and JSON outputs behind every table and figure in the paper
 ```
 
@@ -46,6 +46,7 @@ python -m lab.score --regress                              # must pass on all 7 
 python analysis/sixmodels.py . analysis/six.json           # per-run metrics, Kruskal-Wallis, CI
 python analysis/models_vs.py . analysis/models_vs.json     # web interface vs API, pairwise tests
 python analysis/overlap.py . analysis/overlap.json         # failure-cause overlap
+python analysis/web_vs_api.py . analysis/web_vs_api.json   # web vs API, 14 metrics x 3 models (42 tests)
 cd analysis
 python pairs.py                                            # pairwise table
 python tables.py                                           # LaTeX tables
