@@ -3,6 +3,7 @@ Usage: python analysis/models_vs.py <repo_root> analysis/models_vs.json"""
 import sys, json, pathlib, statistics as st, itertools
 from collections import Counter
 ROOT = pathlib.Path(sys.argv[1]); OUT = pathlib.Path(sys.argv[2])
+RUNS = ROOT / 'runs' if (ROOT / 'runs').is_dir() else ROOT   # run folders may sit at the repository root
 sys.path[:0] = [str(ROOT), str(ROOT / 'pipeline')]
 import lab.score as S
 from lab.score import verifiability
@@ -16,7 +17,7 @@ M = ['opus','gemini31','dsflash']; CH = ['chat','api']
 runs = {}
 for key, d in SETS.items():
     L = []
-    for md in sorted((ROOT/'runs'/d).glob('run_*.md')):
+    for md in sorted((RUNS/d).glob('run_*.md')):
         rows, ap, f = rv(md.read_text(encoding='utf-8'), S._grounding_index)
         ints = lambda k, rs: [r[k] for r in rs if isinstance(r.get(k), int)]
         ini = [r for r in rows if str(r.get('state','')).strip()=='Initial']

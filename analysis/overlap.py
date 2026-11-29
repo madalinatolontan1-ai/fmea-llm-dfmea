@@ -1,5 +1,6 @@
 import sys, json, re, pathlib, statistics as st, itertools
 ROOT = pathlib.Path(sys.argv[1]); sys.path[:0] = [str(ROOT), str(ROOT/'pipeline')]
+RUNS = ROOT / 'runs' if (ROOT / 'runs').is_dir() else ROOT   # run folders may sit at the repository root
 import lab.score as S
 rv = S._load_checker()
 SETS = {'fable':'v3_datasheet/fable','opus':'v3_datasheet/opus','gpt':'v3_datasheet/gpt','grok':'v3_datasheet/grok','gemini31':'v3_datasheet/gemini31','dsflash':'v6_api/dsflash'}
@@ -9,7 +10,7 @@ jac = lambda a, b: len(a & b) / len(a | b) if a | b else 0.0
 C = {}
 for m, d in SETS.items():
     C[m] = []
-    for md in sorted((ROOT/'runs'/d).glob('run_*.md')):
+    for md in sorted((RUNS/d).glob('run_*.md')):
         rows, ap, f = rv(md.read_text(encoding='utf-8'), S._grounding_index)
         C[m].append({(r.get('signal'), r.get('mode'), r['cause']): toks(r['cause']) for r in rows if str(r.get('state','')).strip()=='Initial' and r.get('cause')})
 def pair(a, b):

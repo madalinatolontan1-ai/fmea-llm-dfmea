@@ -3,6 +3,7 @@ Usage: python analysis/sixmodels.py <repo_root> analysis/six.json"""
 import sys, json, re, pathlib, statistics as st, random, itertools
 from collections import Counter
 ROOT = pathlib.Path(sys.argv[1]); OUT = pathlib.Path(sys.argv[2])
+RUNS = ROOT / 'runs' if (ROOT / 'runs').is_dir() else ROOT   # run folders may sit at the repository root
 sys.path[:0] = [str(ROOT), str(ROOT / 'pipeline')]
 import lab.score as S
 from lab.score import verifiability, citations
@@ -19,7 +20,7 @@ jac = lambda a, b: len(a & b) / len(a | b) if a | b else 0.0
 runs, causes, meta = {}, {}, {}
 for m, d in SETS.items():
     runs[m], causes[m], meta[m] = [], [], []
-    for md in sorted((ROOT/'runs'/d).glob('run_*.md')):
+    for md in sorted((RUNS/d).glob('run_*.md')):
         rows, ap, f = rv(md.read_text(encoding='utf-8'), S._grounding_index)
         v = verifiability(rows); o = v['overall']; sl = v['slots']; c = citations(rows)
         cnt = Counter(x[1] for x in f)
