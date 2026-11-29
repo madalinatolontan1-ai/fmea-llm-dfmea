@@ -1,0 +1,90 @@
+{
+  "sample_sonnet5.md": {
+    "rows": 10,
+    "total_findings": 9,
+    "counts": {
+      "AP": 4,
+      "SEVERITY": 2,
+      "MONOTONICITY": 1,
+      "INITIAL-STATE": 2
+    },
+    "verifiable_rate": 0.0,
+    "mismatch_rate": 0.0,
+    "slots": 23
+  },
+  "v3_chatgpt.md": {
+    "rows": 36,
+    "total_findings": 50,
+    "counts": {
+      "OCCURRENCE-ANCHOR?": 15,
+      "OCCURRENCE-ANCHOR": 17,
+      "DETECTION-ANCHOR?": 18
+    },
+    "verifiable_rate": 0.3333,
+    "mismatch_rate": 0.2267,
+    "slots": 75
+  },
+  "v3_deepseek.md": {
+    "rows": 14,
+    "total_findings": 38,
+    "counts": {
+      "SEVERITY-ANCHOR": 3,
+      "OCCURRENCE-ANCHOR?": 14,
+      "DETECTION-ANCHOR?": 14,
+      "GROUNDING": 7
+    },
+    "verifiable_rate": 0.0,
+    "mismatch_rate": 0.0968,
+    "slots": 31
+  },
+  "v3_gemini.md": {
+    "rows": 12,
+    "total_findings": 34,
+    "counts": {
+      "SEVERITY-ANCHOR?": 5,
+      "OCCURRENCE-ANCHOR?": 12,
+      "DETECTION-ANCHOR?": 12,
+      "EDITION": 5
+    },
+    "verifiable_rate": 0.0333,
+    "mismatch_rate": 0.0,
+    "slots": 30
+  },
+  "v3_grok.md": {
+    "rows": 24,
+    "total_findings": 50,
+    "counts": {
+      "SEVERITY-ANCHOR?": 1,
+      "OCCURRENCE-ANCHOR?": 24,
+      "DETECTION-ANCHOR?": 24,
+      "EDITION": 1
+    },
+    "verifiable_rate": 0.0755,
+    "mismatch_rate": 0.0,
+    "slots": 53
+  },
+  "v3_opus.md": {
+    "rows": 36,
+    "total_findings": 46,
+    "counts": {
+      "OCCURRENCE-ANCHOR?": 25,
+      "OCCURRENCE-ANCHOR": 2,
+      "DETECTION-ANCHOR?": 19
+    },
+    "verifiable_rate": 0.4103,
+    "mismatch_rate": 0.0256,
+    "slots": 78
+  },
+  "v3_sonnet.md": {
+    "rows": 24,
+    "total_findings": 51,
+    "counts": {
+      "OCCURRENCE-ANCHOR?": 24,
+      "DETECTION-ANCHOR?": 24,
+      "EDITION": 3
+    },
+    "verifiable_rate": 0.1111,
+    "mismatch_rate": 0.0,
+    "slots": 54
+  }
+}

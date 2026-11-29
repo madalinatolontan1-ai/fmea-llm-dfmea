@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "model_key": "fable",
+  "provider": "anthropic",
+  "model_requested": "claude-fable-5-1",
+  "temperature": 1.0,
+  "max_tokens": 32000,
+  "top_p": null,
+  "effort": "high",
+  "truncated": false,
+  "attempts": 1,
+  "timestamp": "2026-11-20T22:43:31+00:00",
+  "harness_version": "1.0.0",
+  "output_bytes": 31063,
+  "model_reported": "claude-fable-5-1",
+  "response_id": "msg_011ChEywfzfbDimLqjkvMzDe",
+  "usage": {
+    "input_tokens": 20075,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 25131,
+    "output_tokens_details": {
+      "thinking_tokens": 13879
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "latency_s": 283.77,
+  "stop_reason": "end_turn"
+}

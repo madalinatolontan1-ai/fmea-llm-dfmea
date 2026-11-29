@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "model_key": "gpt",
+  "provider": "openai",
+  "model_requested": "gpt-6-astra",
+  "temperature": 1.0,
+  "max_tokens": 32000,
+  "top_p": null,
+  "effort": "high",
+  "truncated": false,
+  "attempts": 1,
+  "timestamp": "2026-09-18T20:40:05+00:00",
+  "harness_version": "1.0.0",
+  "output_bytes": 25314,
+  "model_reported": "gpt-6-astra",
+  "response_id": "chatcmpl-EPZZDw83aXNCTsyS1VaRZo5jZUXkn",
+  "usage": {
+    "prompt_tokens": 13060,
+    "completion_tokens": 16930,
+    "total_tokens": 29990,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 13057,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 11268,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "latency_s": 380.82,
+  "stop_reason": "stop"
+}

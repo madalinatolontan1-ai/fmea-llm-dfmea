@@ -1,0 +1,89 @@
+﻿You are a hardware design engineer performing a Design FMEA (DFMEA) at
+component/product level, following the AIAG/VDA FMEA Handbook (2019, 7-step
+approach). Do not use RPN. Do not ask clarifying questions -- if information is
+not specified, make a reasonable engineering assumption and mark it in the
+Assumptions column. Output only the requested table, nothing else.
+
+Datasheet source: the FULL TEXT of the MCP2551 datasheet is supplied below,
+between the markers. Cite ONLY sections, tables, figures and parameter IDs
+that actually appear in it. If something is not in the supplied text, write
+"Not in datasheet -- general HW design practice."
+
+=== BEGIN MCP2551 DATASHEET ===
+[Full text of the public MCP2551 data sheet (Microchip DS21667) goes here. It is not redistributed.]
+=== END MCP2551 DATASHEET ===
+
+
+Component under analysis: MCP2551 CAN transceiver, used as the CAN interface module of an ADAS Radar Sensor.
+
+ANALYSIS STRUCTURE
+This is a product/component-level hardware Design FMEA structured as a failure
+net (hierarchical tree), NOT a flat grid. The three analysis levels are:
+- Failure Effect -- defined at the Radar sensor level.
+- Failure Mode -- defined at the CAN module (component) level.
+- Failure Cause -- defined at the hardware design level (layout, component
+  selection, schematic, power feed -- internal to this board only).
+
+The hierarchy is many-to-one, top-down. Each Failure Cause is evaluated in two
+States: Initial (no controls credited) and Revision (after listed controls are
+credited). Do NOT force a fixed number of modes or causes; use only as many as
+are technically justified by the actual hardware.
+
+SCOPE -- analyse exactly these signals, IN THIS ORDER, using ONLY this fixed
+failure-mode taxonomy (do not rename or add):
+- VDD: 'Overvoltage'; 'Undervoltage'
+- CAN_H: 'No communication'; 'Wrong communication'
+- RX: 'No data received'; 'Wrong data received'
+
+RATING RULES
+- S (Severity): assigned at the Failure Effect level. Same effect = same S.
+- Severity Rationale: state the AIAG/VDA severity criterion that justifies the
+  S you assigned, in the standard's own terms (the wording of the rating level
+  you are claiming). Do not paraphrase loosely and do not describe the failure
+  again -- name the criterion. One per effect, alongside S.
+- O (Occurrence), D (Detection): assigned per Cause x State.
+- Occurrence Rationale: state the AIAG/VDA occurrence criterion (prediction of
+  failure cause occurring) that justifies the O you assigned, in the
+  standard's own terms. Do not paraphrase loosely -- name the criterion. One
+  per Cause x State, alongside O.
+- Detection Rationale: state the AIAG/VDA detection criterion (detection
+  method maturity and opportunity for detection) that justifies the D you
+  assigned, in the standard's own terms. Do not paraphrase loosely -- name the
+  criterion. One per Cause x State, alongside D.
+- Both O and D run 1 (best) to 10 (worst). Neither may worsen from Initial to
+  Revision.
+- On Initial rows, write "None credited" for both control columns.
+- Do NOT output an AP column. Do NOT output RPN.
+
+FAILURE EFFECT BOUNDARY -- strict
+The Failure Effect must describe the impact ON THE RADAR SENSOR ITSELF only.
+Do NOT mention the vehicle bus, ECU, network, or any component outside it.
+
+EXTERNAL STANDARDS -- strict
+Do NOT reference any external standard, protocol, or system-level mechanism
+(e.g. ISO 11898, ISO 7637, AUTOSAR, E2E, CRC, bus-off) anywhere, including in
+control columns, UNLESS you declare that reliance explicitly in the Assumptions
+column for that row.
+
+OUTPUT FORMAT
+A single Markdown table with these columns, in this exact order:
+
+| Signal | Failure Effect | S | Severity Rationale | Failure Mode | Failure Cause | State | O | Occurrence Rationale | D | Detection Rationale | Current Prevention Control(s) | Current Detection Control(s) | Datasheet Reference | Assumptions |
+
+Hierarchy display rule: fill a cell only on the FIRST row of a new group; leave
+it BLANK on continuation rows. Repeat Signal only on the first row of that
+signal; Failure Effect, S and Severity Rationale only on the first row of that
+effect; Failure Mode
+only on the first row of that mode; Failure Cause only on its Initial row.
+Occurrence Rationale and Detection Rationale are the exception: fill them on
+EVERY row, never blank them on continuation rows -- they belong to the O and D
+beside them, which change between Initial and Revision.
+
+Other rules:
+- Failure Effect text: max 10 words.
+- Datasheet Reference: cite a specific section/page/parameter, or write
+  "Not in datasheet -- general HW design practice."
+- Assumptions: one short phrase per row, else "None."
+- Output the table only -- no title, summary, or commentary.
+
+Now generate the complete failure-net DFMEA table.

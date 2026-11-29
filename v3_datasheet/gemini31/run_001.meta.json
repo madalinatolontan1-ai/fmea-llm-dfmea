@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "model_key": "gemini31",
+  "provider": "google",
+  "model_requested": "gemini-3.1-pro-preview",
+  "temperature": 1.0,
+  "max_tokens": 32000,
+  "top_p": null,
+  "effort": "high",
+  "truncated": false,
+  "attempts": 1,
+  "timestamp": "2026-09-18T21:46:28+00:00",
+  "harness_version": "1.0.0",
+  "output_bytes": 3995,
+  "model_reported": "gemini-3.1-pro-preview",
+  "response_id": "E7Gtap2cEIfmxN8PvbrQ0Qo",
+  "usage": {
+    "promptTokenCount": 14846,
+    "candidatesTokenCount": 952,
+    "totalTokenCount": 19621,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 14846
+      }
+    ],
+    "thoughtsTokenCount": 3823,
+    "serviceTier": "standard"
+  },
+  "latency_s": 33.83,
+  "stop_reason": "STOP"
+}

@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "model_key": "grok",
+  "provider": "xai",
+  "model_requested": "grok-4.6",
+  "temperature": 1.0,
+  "max_tokens": 32000,
+  "top_p": null,
+  "effort": "high",
+  "truncated": false,
+  "attempts": 1,
+  "timestamp": "2026-09-18T21:31:29+00:00",
+  "harness_version": "1.0.0",
+  "output_bytes": 7987,
+  "model_reported": "grok-4.6",
+  "response_id": "68d24c4e-56d5-91f4-b436-696cd0d0e1f5",
+  "usage": {
+    "prompt_tokens": 13717,
+    "completion_tokens": 2094,
+    "total_tokens": 27869,
+    "prompt_tokens_details": {
+      "text_tokens": 13717,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "cached_tokens": 13696
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 12058,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 918020000
+  },
+  "latency_s": 233.99,
+  "stop_reason": "stop"
+}
