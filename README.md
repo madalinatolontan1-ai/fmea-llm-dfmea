@@ -18,6 +18,7 @@ v3_datasheet/<model>/        API runs: fable, opus, gpt, grok, gemini31 (8 each)
 v6_api/dsflash/              API runs: DeepSeek V4.1-Flash (8)
 v6_chat/<model>/             web-interface runs used for validation: opus, gemini31, dsflash (8 each)
 analysis/                    scripts and JSON outputs behind every table and figure in the paper
+validation/                  manual check of the analyzer: 100 sampled slots, human labels, agreement script
 ```
 
 Each API run is a pair `run_NNN.md` (the model's table) and `run_NNN.meta.json`
@@ -47,6 +48,7 @@ python analysis/sixmodels.py . analysis/six.json           # per-run metrics, Kr
 python analysis/models_vs.py . analysis/models_vs.json     # web interface vs API, pairwise tests
 python analysis/overlap.py . analysis/overlap.json         # failure-cause overlap
 python analysis/web_vs_api.py . analysis/web_vs_api.json   # web vs API, 14 metrics x 3 models (42 tests)
+python validation/agreement.py validation/sample_100.csv   # analyzer vs human (83/100, kappa 0.66)
 cd analysis
 python pairs.py                                            # pairwise table
 python tables.py                                           # LaTeX tables
