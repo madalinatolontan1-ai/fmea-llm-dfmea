@@ -1,0 +1,101 @@
+id,model,run,table_row,axis,claimed_rating,state,rationale,analyzer_verdict,human_matches_claimed_band,human_if_no
+V001,fable,run_007,5,D,10,Initial,Very low: test procedure yet to be developed; test method not defined,ok,yes,
+V002,grok,run_002,13,O,5,Initial,Low: similar to previous design with relatively few failures,unverifiable,no,other band
+V003,opus,run_006,4,O,3,Revision,Low: almost identical mature design with long-term field exposure; prevention controls standardized in layout rules,unverifiable,yes,
+V004,fable,run_002,30,D,4,Revision,"High -- Proven test method for verification of functionality or validation of performance, quality, reliability and durability; planned timing is sufficient to modify production tools before release for production; Pass-Fail testing.",ok,yes,
+V005,fable,run_005,40,D,4,Revision,"Moderate -- Proven test method for verification of functionality or validation of performance, quality, reliability and durability; planned timing is later in the product development cycle such that test failures may result in production delays; Test-to-Failure",mismatch,no,other band
+V006,fable,run_005,8,D,4,Revision,"Moderate -- Proven test method for verification of functionality or validation of performance, quality, reliability and durability; planned timing is later in the product development cycle such that test failures may result in production delays; Test-to-Failure",mismatch,no,other band
+V007,opus,run_001,20,O,3,Revision,"Low (3) — detail changes to a previous design under comparable operating conditions, with testing/field experience",unverifiable,no,no band
+V008,gpt,run_005,3,D,10,Initial,Very Low — No test or analytical method planned or test method not defined.,ok,yes,
+V009,opus,run_007,29,O,5,Initial,Moderate — detail changes to previous design using proven technology; prevention controls capable of finding deficiencies and give some indication of performance,ok,yes,
+V010,dsflash,run_007,23,O,5,Initial,Occurrence 5: Moderate -- occasional failures with similar designs; prevention control not credited.,unverifiable,no,other band
+V011,gpt,run_002,25,D,10,Initial,No test or analysis method available and/or planned.,unverifiable,yes,
+V012,dsflash,run_003,36,D,3,Revision,High: automated in-process detection with high maturity,unverifiable,no,other band
+V013,gpt,run_006,7,O,10,Initial,No experience for verification/validation and/or no prevention controls in place.,unverifiable,no,
+V014,fable,run_005,30,O,3,Revision,Low -- New design with successfully completed test procedure; design expected to conform to standards and best practices with significant margin of confidence; prevention controls capable of finding deficiencies and predict conformance of production design,ok,yes,
+V015,opus,run_005,19,O,6,Initial,"Moderate — prediction of the failure cause occurring is occasional; new layout topology, no prevention control credited",unverifiable,no,other band
+V016,fable,run_002,23,D,10,Initial,Very low -- Test procedure yet to be developed.,ok,yes,
+V017,gpt,run_006,35,D,10,Initial,No test or analysis method has been established or is known.,unverifiable,yes,
+V018,dsflash,run_004,9,S,8,Initial,Loss of primary function,ok,yes,
+V019,gpt,run_006,29,D,10,Initial,No test or analysis method has been established or is known.,unverifiable,yes,
+V020,opus,run_006,31,S,10,Initial,"Affects safe operation of the vehicle and/or other vehicles, the health of driver or passenger(s) or road user(s) or pedestrian(s)",ok,yes,
+V021,fable,run_006,22,D,2,Revision,"High: Proven test method for verification of functionality or validation of performance, quality, reliability and durability; planned timing sufficient to modify production tools before release for production; Degradation testing",ok,yes,
+V022,dsflash,run_007,11,D,7,Initial,Detection 7: Low -- detection method not mature or timely; detection control not credited.,unverifiable,no,other band
+V023,opus,run_002,7,D,10,Initial,"No detection method defined; test procedure yet to be developed, no opportunity for detection",ok,yes,
+V024,gemini31,run_004,6,D,4,Revision,Testing with pass/fail criteria prior to design freeze,unverifiable,yes,
+V025,fable,run_002,1,O,7,Initial,"High -- New design based on similar technology and materials; standards, best practices and design rules apply to the baseline design but not the innovations; prevention controls provide limited indication of performance.",ok,no,
+V026,fable,run_001,24,O,3,Revision,Low -- detail changes to known design with testing under comparable operating conditions; design expected to conform to standards and best practices; prevention controls capable of finding deficiencies and predict conformance of production design,ok,yes,
+V027,grok,run_006,19,S,7,Initial,Degradation of primary function,ok,yes,
+V028,fable,run_001,29,D,10,Initial,Very low -- test method not defined; test procedure yet to be developed,ok,yes,
+V029,grok,run_008,23,O,5,Initial,"Low occurrence: similar design, relatively few failures",unverifiable,no,other band
+V030,opus,run_005,27,O,5,Initial,"Moderate — prediction of the failure cause occurring is occasional; mode design not previously validated, no prevention control credited",mismatch,no,other band
+V031,gpt,run_002,14,D,5,Revision,"Test method is proven for verification of functionality or validation of performance, quality, reliability, and durability. Tests are planned early in the product development cycle to allow for design changes and/or retooling prior to production release.",unverifiable,no,
+V032,grok,run_007,13,D,7,Initial,Detection method maturity: not proven on this product; opportunity: design verification pass/fail,unverifiable,no,other band
+V033,fable,run_007,23,D,10,Initial,Very low: test procedure yet to be developed; test method not defined,ok,yes,
+V034,opus,run_006,7,O,6,Initial,Moderate: similar to previous designs using existing technology and materials; no prevention control credited,unverifiable,yes,
+V035,fable,run_004,16,D,4,Revision,High – Proven test method for verification of functionality/validation of performance; planned timing sufficient to modify production tools before release; Pass-Fail Testing.,ok,yes,
+V036,fable,run_002,21,D,10,Initial,Very low -- Test procedure yet to be developed.,ok,yes,
+V037,opus,run_005,21,D,10,Initial,No detection method defined; failure cause cannot be detected,unverifiable,yes,
+V038,opus,run_002,13,S,8,Initial,"Loss of primary function necessary for normal driving during the expected service life (S=8 criterion, product effect level)",ok,yes,
+V039,opus,run_006,29,D,10,Initial,No test or inspection method established; failure cause cannot be detected or is not analysed,unverifiable,no,other band
+V040,opus,run_002,35,S,10,Initial,"Affects safe operation of the vehicle and/or other vehicles, health of driver, passengers, road users or pedestrians (S=10 criterion)",ok,yes,
+V041,gpt,run_003,28,O,8,Revision,High — New design based on similar technology and materials; new application or change in operating profile/duty cycle.,mismatch,no,other band
+V042,fable,run_006,27,O,7,Initial,"High: New design based on similar technology and materials; new application or change in duty cycle/operating conditions; no product verification/validation experience; standards, best practices and design rules apply to the baseline design but not the innovations; prevention controls provide limited indication of performance",ok,yes,
+V043,opus,run_004,23,O,6,Initial,Moderate — design similar to previous designs but with changed operating conditions; no prevention control credited,unverifiable,no,other band
+V044,gpt,run_005,9,D,10,Initial,Very Low — No test or analytical method planned or test method not defined.,ok,no,other band
+V045,fable,run_008,31,O,7,Initial,O7 (High): New design based on similar technology and materials; new application or change in duty cycle/operating conditions; no product verification/validation experience; prevention controls provide limited indication of performance.,ok,yes,
+V046,opus,run_005,25,S,8,Initial,Loss of primary function necessary for normal operation during the expected service life,ok,yes,
+V047,dsflash,run_006,3,D,8,Initial,Detection criterion: Very low - failure mode not detected or cannot be detected.,unverifiable,no,other band
+V048,fable,run_003,22,O,3,Revision,"Detail changes to known design, same application with minor change in duty cycle or operating conditions, and testing or field experience in comparable operating conditions",ok,yes,
+V049,gpt,run_003,15,O,8,Initial,High — New design based on similar technology and materials; new application or change in operating profile/duty cycle.,mismatch,no,other band
+V050,gemini31,run_002,1,S,8,Initial,Loss of primary function,ok,yes,
+V051,fable,run_004,29,O,6,Initial,High – Similar to previous designs using existing technology and materials; changes in operating conditions; standards and design rules exist but are insufficient to ensure the failure cause will not occur; prevention controls provide some ability to prevent a failure cause.,ok,yes,
+V052,gemini31,run_001,11,S,7,Initial,Degradation of primary function,ok,yes,
+V053,fable,run_003,15,D,10,Initial,Test procedure yet to be developed; test method not defined,ok,no,other band
+V054,fable,run_003,8,O,3,Revision,"Detail changes to known design, same application with minor change in duty cycle or operating conditions, and testing or field experience in comparable operating conditions",ok,yes,
+V055,gpt,run_001,1,O,7,Initial,High — New design based on similar technology and materials.,unverifiable,yes,
+V056,gpt,run_001,9,O,7,Initial,High — New design based on similar technology and materials.,unverifiable,yes,
+V057,grok,run_008,14,O,3,Revision,"Remote occurrence: identical design, few isolated failures",unverifiable,no,
+V058,fable,run_008,6,D,4,Revision,"D4 (Moderate): Proven test method for verification of functionality or validation of performance, quality, reliability and durability; planned timing later in the product development cycle such that test failures may result in production delays for re-design/re-tooling; test-to-fail testing.",mismatch,no,other band
+V059,dsflash,run_007,5,S,8,Initial,Severity 8: High -- loss of primary function.,ok,yes,
+V060,dsflash,run_003,13,S,8,Initial,"Loss of primary function (vehicle operable, but primary function inoperative)",ok,yes,
+V061,grok,run_003,14,O,3,Revision,Proven in use; prevention controls provide high confidence failure cause will not occur,unverifiable,no,
+V062,fable,run_007,27,O,5,Initial,Moderate: detail changes to previous design using proven technology; best practices re-evaluated but not yet proven; prevention controls capable of finding deficiencies and provide some indication of performance,ok,yes,
+V063,opus,run_008,35,D,10,Initial,No detection method defined; no test procedure available,ok,yes,
+V064,gpt,run_003,14,D,5,Revision,Test method has been proven to detect the failure mode or cause; testing prior to design freeze.,mismatch,no,other band
+V065,gpt,run_004,16,D,7,Revision,Test method proven for effectiveness and reliability; pass/fail testing.,unverifiable,yes,
+V066,fable,run_002,22,O,3,Revision,Low -- Detail changes to known design with testing or field experience under comparable operating conditions; design expected to conform to standards and best practices with significant margin of confidence; prevention controls capable of finding deficiencies related to the failure cause and predict conformance of production design.,ok,yes,
+V067,grok,run_002,12,D,3,Revision,High: proven test method designed to detect this cause prior to production,mismatch,no,other band
+V068,fable,run_004,25,O,6,Initial,High – Similar to previous designs using existing technology and materials; changes in operating conditions; standards and design rules exist but are insufficient to ensure the failure cause will not occur; prevention controls provide some ability to prevent a failure cause.,ok,yes,
+V069,dsflash,run_008,31,S,7,Initial,Degradation of primary function,ok,yes,
+V070,dsflash,run_003,25,D,7,Initial,Very low: detection method not mature and opportunity is low,unverifiable,no,other band
+V071,fable,run_003,6,O,2,Revision,Almost identical mature design with long-term field exposure; same application with comparable duty cycle and operating conditions; testing or field experience under comparable operating conditions,ok,yes,
+V072,fable,run_004,13,D,10,Initial,Very low – Test procedure yet to be developed; test method not defined.,ok,yes,
+V073,opus,run_005,35,D,10,Initial,No detection method defined; opportunity for detection not established,unverifiable,no,other band
+V074,fable,run_001,35,O,6,Initial,Moderate -- similar to previous designs using existing technology and materials; similar application with changes in operating conditions; standards and design rules exist but are insufficient to ensure the failure cause will not occur,ok,yes,
+V075,gemini31,run_005,7,S,7,Initial,Degradation of primary function,ok,yes,
+V076,fable,run_002,13,O,5,Initial,Moderately high -- Detail changes to previous design using proven technology and materials; best practices re-evaluated for this design but not yet proven; prevention controls capable of finding deficiencies related to the failure cause and provide some indication of performance.,ok,yes,
+V077,gpt,run_001,36,D,7,Revision,Test method is new; not proven. Test planned early in the product development cycle.,mismatch,no,
+V078,gpt,run_007,2,O,7,Revision,New design based on similar technology and materials.,unverifiable,yes,
+V079,opus,run_008,19,S,10,Initial,"Affects safe operation of the vehicle and/or other vehicles, the health of driver or passenger or road users or pedestrians",ok,yes,
+V080,dsflash,run_004,22,O,3,Revision,Low: failure cause occurs rarely,unverifiable,no,
+V081,opus,run_001,16,O,2,Revision,Low (2) — almost identical mature design with long-term field exposure under comparable operating conditions,ok,yes,
+V082,gpt,run_007,11,D,10,Initial,No test or analysis method established or known. No credited detection opportunity.,unverifiable,no,
+V083,grok,run_001,4,O,2,Revision,Failure cause eliminated through preventive control; almost no failures,mismatch,no,
+V084,opus,run_005,15,O,6,Initial,"Moderate — prediction of the failure cause occurring is occasional; mode-selection design not previously validated, no prevention control credited",mismatch,no,
+V085,opus,run_004,23,D,8,Initial,New test method; detection capability not yet proven,ok,no,
+V086,fable,run_005,31,D,10,Initial,Very low -- Test procedure yet to be developed; test method not defined,ok,yes,
+V087,dsflash,run_004,17,D,6,Initial,Low: detection opportunity by visual/tactile examination,unverifiable,no,
+V088,dsflash,run_002,13,S,7,Initial,Severity 7: Degradation of primary function.,ok,yes,
+V089,grok,run_008,26,D,3,Revision,High: product validation testing prior to launch,unverifiable,no,
+V090,grok,run_007,27,O,4,Initial,Prediction of failure cause occurring: very low (isolated failures),unverifiable,no,
+V091,gpt,run_002,12,O,5,Revision,New design based on similar technology and materials. New application or change in duty cycle / operating conditions. Previous verification and/or validation experience.,mismatch,no,
+V092,fable,run_005,17,D,10,Initial,Very low -- Test procedure yet to be developed; test method not defined,ok,yes,
+V093,opus,run_003,25,D,9,Initial,Test method not designed specifically to detect this failure cause; test procedure yet to be developed,ok,yes,
+V094,gpt,run_008,9,S,8,Initial,Loss of primary vehicle function necessary for normal driving during expected service life.,ok,yes,
+V095,grok,run_003,1,O,8,Initial,"New design, new application, or change in duty cycle/operating conditions",unverifiable,yes,
+V096,opus,run_003,7,D,9,Initial,Test method not designed specifically to detect this failure cause; test procedure yet to be developed,ok,no,
+V097,gpt,run_004,16,O,4,Revision,Low — design based on proven technology and materials.,unverifiable,no,
+V098,gpt,run_003,18,D,5,Revision,Test method has been proven to detect the failure mode or cause; testing prior to design freeze.,mismatch,no,
+V099,gpt,run_003,22,D,5,Revision,Test method has been proven to detect the failure mode or cause; testing prior to design freeze.,mismatch,no,
+V100,fable,run_007,34,D,3,Revision,Moderate: proven test method for verification of functionality/validation of performance; planned timing later in product development cycle; Degradation testing,mismatch,no,
